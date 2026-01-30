@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amity University Tashkent</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container top-bar__content">
+        <span>Amity University Tashkent</span>
+        <div class="language-switcher">
+          <span data-i18n="languageLabel">Language</span>
+          <select data-lang-select>
+            <option value="en">EN</option>
+            <option value="ru">RU</option>
+            <option value="uz">UZ</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="index.html">AUT</a>
+        <nav class="nav-links">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <details class="nav-item">
+            <summary data-i18n="navAbout">About</summary>
+            <div class="nav-sub">
+              <a href="about.html" data-i18n="navAbout">About</a>
+              <a href="about.html#mission" data-i18n="navMission">Mission</a>
+              <a href="accreditation.html" data-i18n="navAccreditation">Accreditation</a>
+              <a href="people.html" data-i18n="navAdministration">Administration</a>
+              <a href="partners.html" data-i18n="navPartners">Partners</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navPrograms">Programs</summary>
+            <div class="nav-sub">
+              <a href="programs.html" data-i18n="navBachelor">Bachelor Programs</a>
+              <a href="programs.html#study-abroad" data-i18n="navStudyAbroad">Study Abroad</a>
+              <a href="programs.html#study-abroad" data-i18n="navSemesterAbroad">Semester Abroad</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navStudentLife">Student Life</summary>
+            <div class="nav-sub">
+              <a href="student-life.html" data-i18n="navStudentLife">Student Life</a>
+              <a href="student-life.html#clubs" data-i18n="navClubs">Clubs</a>
+              <a href="student-life.html#services" data-i18n="navServices">Services</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navNewsEvents">News & Events</summary>
+            <div class="nav-sub">
+              <a href="news.html" data-i18n="sectionNews">News</a>
+              <a href="news.html#events" data-i18n="sectionEvents">Events</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navAdmissions">Admissions</summary>
+            <div class="nav-sub">
+              <a href="admissions.html" data-i18n="navApply">Apply</a>
+              <a href="admissions.html#visa" data-i18n="navVisa">Visa & Arrival</a>
+              <a href="contact.html" data-i18n="navContact">Contact</a>
+            </div>
+          </details>
+          <a href="alumni.html" data-i18n="navAlumni">Alumni</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+        <div class="search-bar">
+          <input type="search" data-search-input data-i18n-placeholder="searchPlaceholder" placeholder="Search programs, news, events..." />
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero__content">
+        <h1 data-i18n="heroTitle">Amity University Tashkent</h1>
+        <p data-i18n="heroSubtitle">
+          International standards. Academic excellence. Future-ready graduates.
+        </p>
+        <div class="button-group">
+          <a class="button" href="admissions.html" data-i18n="ctaApply">Apply Now</a>
+          <a class="button button--ghost" href="campuses.html" data-i18n="ctaVisit">Visit</a>
+          <a class="button button--ghost" href="programs.html" data-i18n="ctaPrograms">Program Details</a>
+          <a class="button button--ghost" href="contact.html" data-i18n="ctaContact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="sectionQuickLinks">Quick Links</h2>
+        <p class="lead">Navigate AUT essentials in one click.</p>
+        <div class="grid grid--3">
+          <a class="card" href="about.html">
+            <strong data-i18n="navAbout">About</strong>
+            <span class="card__meta">Mission, accreditation, leadership</span>
+          </a>
+          <a class="card" href="programs.html">
+            <strong data-i18n="navPrograms">Programs</strong>
+            <span class="card__meta">Bachelor, study abroad, semester abroad</span>
+          </a>
+          <a class="card" href="admissions.html">
+            <strong data-i18n="navAdmissions">Admissions</strong>
+            <span class="card__meta">Apply, visas, support</span>
+          </a>
+          <a class="card" href="student-life.html">
+            <strong data-i18n="navStudentLife">Student Life</strong>
+            <span class="card__meta">Clubs, facilities, services</span>
+          </a>
+          <a class="card" href="news.html">
+            <strong data-i18n="navNewsEvents">News & Events</strong>
+            <span class="card__meta">Latest updates</span>
+          </a>
+          <a class="card" href="contact.html">
+            <strong data-i18n="navContact">Contact</strong>
+            <span class="card__meta">Reach AUT</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container">
+        <h2 data-i18n="sectionStats">AUT in Numbers</h2>
+        <div class="stats">
+          <div class="stat">
+            <strong>2,000+</strong>
+            <span data-i18n="statStudents">Students</span>
+          </div>
+          <div class="stat">
+            <strong>15+</strong>
+            <span data-i18n="statPrograms">Programs</span>
+          </div>
+          <div class="stat">
+            <strong>100+</strong>
+            <span data-i18n="statPartners">Industry Partners</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="sectionNews">Latest News</h2>
+        <p class="lead" data-i18n="newsPlaceholder">News items are curated from the official AUT News list.</p>
+        <a class="button button--ghost" data-section="news-link" href="https://amity.uz/en/lists/news" target="_blank" rel="noopener">View official news</a>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container">
+        <h2 data-i18n="sectionEvents">Upcoming Events</h2>
+        <p class="lead" data-i18n="eventsPlaceholder">Event details are published on the official AUT Events page.</p>
+        <div class="grid grid--3" data-section="events"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 data-i18n="sectionPrograms">Academic Programs</h2>
+        <p class="lead" data-i18n="programsPlaceholder">Browse official program pages and filter by keyword.</p>
+        <div class="grid grid--3" data-section="programs"></div>
+      </div>
+    </section>
+
+    <section class="section section--muted">
+      <div class="container">
+        <h2 data-i18n="sectionResources">Resources</h2>
+        <div class="grid grid--2">
+          <a class="card" data-section="partners-link" href="https://amity.uz/en/pages/partners" target="_blank" rel="noopener">
+            <strong data-i18n="sectionPartners">Partners</strong>
+            <span class="card__meta">Official AUT partners listing</span>
+          </a>
+          <a class="card" data-section="regulatory-link" href="https://amity.uz/en/pages/view/regulatory_documents" target="_blank" rel="noopener">
+            <strong data-i18n="sectionRegulatory">Regulatory & Policy</strong>
+            <span class="card__meta">Regulatory documents and policies</span>
+          </a>
+          <a class="card" data-section="campuses-link" href="https://amity.uz/en/pages/campuses" target="_blank" rel="noopener">
+            <strong data-i18n="sectionCampuses">Campuses</strong>
+            <span class="card__meta">Campus locations and tours</span>
+          </a>
+          <a class="card" data-section="flipbook-link" href="https://online.fliphtml5.com/gklwk/tfxn/?1708665198194#p=6" target="_blank" rel="noopener">
+            <strong>Digital Prospectus</strong>
+            <span class="card__meta">Flipbook brochure</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>AUT</h3>
+          <p data-i18n="footerDisclaimer">Content links direct to the official AUT website.</p>
+        </div>
+        <div>
+          <h4 data-i18n="sectionContact">Contact AUT</h4>
+          <a data-section="contact-link" href="https://amity.uz/en/site/contact" target="_blank" rel="noopener">Official contact page</a>
+        </div>
+        <div>
+          <h4 data-i18n="sectionAdmissions">Admissions</h4>
+          <a data-section="visa-link" href="https://amity.uz/en/pages/view/visa_and_arrival" target="_blank" rel="noopener">Visa & Arrival</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

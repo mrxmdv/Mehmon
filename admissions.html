@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admissions | AUT</title>
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container top-bar__content">
+        <span>Amity University Tashkent</span>
+        <div class="language-switcher">
+          <span data-i18n="languageLabel">Language</span>
+          <select data-lang-select>
+            <option value="en">EN</option>
+            <option value="ru">RU</option>
+            <option value="uz">UZ</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <header class="header">
+      <div class="container nav">
+        <a class="logo" href="index.html">AUT</a>
+        <nav class="nav-links">
+          <a href="index.html" data-i18n="navHome">Home</a>
+          <details class="nav-item">
+            <summary data-i18n="navAbout">About</summary>
+            <div class="nav-sub">
+              <a href="about.html" data-i18n="navAbout">About</a>
+              <a href="about.html#mission" data-i18n="navMission">Mission</a>
+              <a href="accreditation.html" data-i18n="navAccreditation">Accreditation</a>
+              <a href="people.html" data-i18n="navAdministration">Administration</a>
+              <a href="partners.html" data-i18n="navPartners">Partners</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navPrograms">Programs</summary>
+            <div class="nav-sub">
+              <a href="programs.html" data-i18n="navBachelor">Bachelor Programs</a>
+              <a href="programs.html#study-abroad" data-i18n="navStudyAbroad">Study Abroad</a>
+              <a href="programs.html#study-abroad" data-i18n="navSemesterAbroad">Semester Abroad</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navStudentLife">Student Life</summary>
+            <div class="nav-sub">
+              <a href="student-life.html" data-i18n="navStudentLife">Student Life</a>
+              <a href="student-life.html#clubs" data-i18n="navClubs">Clubs</a>
+              <a href="student-life.html#services" data-i18n="navServices">Services</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navNewsEvents">News & Events</summary>
+            <div class="nav-sub">
+              <a href="news.html" data-i18n="sectionNews">News</a>
+              <a href="news.html#events" data-i18n="sectionEvents">Events</a>
+            </div>
+          </details>
+          <details class="nav-item">
+            <summary data-i18n="navAdmissions">Admissions</summary>
+            <div class="nav-sub">
+              <a href="admissions.html" data-i18n="navApply">Apply</a>
+              <a href="admissions.html#visa" data-i18n="navVisa">Visa & Arrival</a>
+              <a href="contact.html" data-i18n="navContact">Contact</a>
+            </div>
+          </details>
+          <a href="alumni.html" data-i18n="navAlumni">Alumni</a>
+          <a href="contact.html" data-i18n="navContact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="breadcrumbs"><span data-i18n="breadcrumbHome">Home</span> / <span data-i18n="navAdmissions">Admissions</span></div>
+        <h2 data-i18n="sectionAdmissions">Admissions & Apply</h2>
+        <p class="lead">Apply online, request information, and review visa guidance on the official AUT pages.</p>
+        <div class="grid grid--2">
+          <div class="card" id="visa">
+            <span class="badge" data-i18n="ctaApply">Apply Now</span>
+            <p>Applications are managed through the official AUT admissions system.</p>
+            <a class="button button--ghost" href="https://amity.uz/en/site/contact" target="_blank" rel="noopener">Apply via AUT</a>
+          </div>
+          <div class="card">
+            <span class="badge" data-i18n="navVisa">Visa & Arrival</span>
+            <p>Visa and arrival information is detailed on the official AUT page.</p>
+            <a class="button button--ghost" data-section="visa-link" href="https://amity.uz/en/pages/view/visa_and_arrival" target="_blank" rel="noopener">Visa & Arrival</a>
+          </div>
+          <div class="card">
+            <span class="badge">Vacancies</span>
+            <p>See AUT vacancies and opportunities on the official page.</p>
+            <a class="button button--ghost" data-section="vacancies-link" href="https://amity.uz/en/pages/view/vacancies" target="_blank" rel="noopener">Vacancies</a>
+          </div>
+          <div class="card">
+            <span class="badge">Request Information</span>
+            <form class="form">
+              <input type="text" data-i18n-placeholder="formName" placeholder="Full name" required />
+              <input type="email" data-i18n-placeholder="formEmail" placeholder="Email" required />
+              <textarea rows="4" data-i18n-placeholder="formMessage" placeholder="Message"></textarea>
+              <button class="button" type="submit" data-i18n="formSubmit">Send request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>AUT</h3>
+          <p data-i18n="footerDisclaimer">Content links direct to the official AUT website.</p>
+        </div>
+        <div>
+          <h4 data-i18n="sectionContact">Contact AUT</h4>
+          <a data-section="contact-link" href="https://amity.uz/en/site/contact" target="_blank" rel="noopener">Official contact page</a>
+        </div>
+        <div>
+          <h4 data-i18n="sectionAdmissions">Admissions</h4>
+          <a data-section="visa-link" href="https://amity.uz/en/pages/view/visa_and_arrival" target="_blank" rel="noopener">Visa & Arrival</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/data.js"></script>
+    <script src="assets/app.js"></script>
+  </body>
+</html>
